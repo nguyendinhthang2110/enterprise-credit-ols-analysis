@@ -1,0 +1,69 @@
+﻿Model_ID,Dependent_Var,Specification,Variable,Coef,SE_HC3,t_or_z,p_value,Sig,CI95_Low,CI95_High,Formatted,N,R2,Adj_R2
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",const,2.4481,1.0913,2.243,0.0249,**,0.3091,4.5871,2.448** (1.091),1145,0.0669,0.0477
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",credit_constrained,-0.6492,0.3297,-1.969,0.0489,**,-1.2954,-0.003,-0.649** (0.330),1145,0.0669,0.0477
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",log_emp,0.6033,0.1657,3.641,0.0003,***,0.2785,0.9281,0.603*** (0.166),1145,0.0669,0.0477
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",log_age,-0.6724,0.2527,-2.661,0.0078,***,-1.1677,-0.1771,-0.672*** (0.253),1145,0.0669,0.0477
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",exporter,-0.0293,0.4129,-0.071,0.9434,,-0.8387,0.78,-0.029 (0.413),1145,0.0669,0.0477
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",foreign_owned,-1.0164,0.7002,-1.452,0.1466,,-2.3888,0.3559,-1.016 (0.700),1145,0.0669,0.0477
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",audited,0.5014,0.3439,1.458,0.1448,,-0.1725,1.1754,0.501 (0.344),1145,0.0669,0.0477
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",female_manager,0.7499,0.4099,1.83,0.0673,*,-0.0534,1.5532,0.750* (0.410),1145,0.0669,0.0477
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",const,2.4431,1.0938,2.234,0.0255,**,0.2994,4.5869,2.443** (1.094),1145,0.0669,0.0469
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",PCC,-0.6833,0.3839,-1.78,0.0751,*,-1.4358,0.0691,-0.683* (0.384),1145,0.0669,0.0469
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",FCC,-0.5645,0.4591,-1.229,0.2189,,-1.4643,0.3354,-0.564 (0.459),1145,0.0669,0.0469
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",log_emp,0.6053,0.1671,3.623,0.0003,***,0.2779,0.9328,0.605*** (0.167),1145,0.0669,0.0469
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",log_age,-0.6714,0.2528,-2.656,0.0079,***,-1.1668,-0.1759,-0.671*** (0.253),1145,0.0669,0.0469
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",exporter,-0.0255,0.4132,-0.062,0.9508,,-0.8354,0.7844,-0.026 (0.413),1145,0.0669,0.0469
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",foreign_owned,-1.0188,0.7005,-1.454,0.1458,,-2.3917,0.3541,-1.019 (0.700),1145,0.0669,0.0469
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",audited,0.4994,0.3448,1.449,0.1475,,-0.1763,1.1751,0.499 (0.345),1145,0.0669,0.0469
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",female_manager,0.7511,0.4109,1.828,0.0675,*,-0.0542,1.5563,0.751* (0.411),1145,0.0669,0.0469
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",const,10.6266,1.8011,5.9,0.0,***,7.0964,14.1568,10.627*** (1.801),1141,0.105,0.0865
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",credit_constrained,-1.2166,0.5921,-2.055,0.0399,**,-2.3771,-0.0561,-1.217** (0.592),1141,0.105,0.0865
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",log_emp,0.8275,0.2615,3.165,0.0016,***,0.315,1.3399,0.827*** (0.261),1141,0.105,0.0865
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",log_age,-1.1692,0.3872,-3.02,0.0025,***,-1.928,-0.4103,-1.169*** (0.387),1141,0.105,0.0865
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",exporter,-0.8939,0.6433,-1.39,0.1647,,-2.1548,0.367,-0.894 (0.643),1141,0.105,0.0865
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",foreign_owned,-0.067,1.5521,-0.043,0.9656,,-3.1089,2.975,-0.067 (1.552),1141,0.105,0.0865
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",audited,1.6824,0.5788,2.907,0.0037,***,0.548,2.8167,1.682*** (0.579),1141,0.105,0.0865
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",female_manager,0.4725,0.6895,0.685,0.4932,,-0.8789,1.8238,0.472 (0.689),1141,0.105,0.0865
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",const,10.6298,1.8054,5.888,0.0,***,7.0912,14.1684,10.630*** (1.805),1141,0.105,0.0857
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",PCC,-1.1889,0.6713,-1.771,0.0766,*,-2.5047,0.1269,-1.189* (0.671),1141,0.105,0.0857
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",FCC,-1.2836,0.937,-1.37,0.1707,,-3.1201,0.5528,-1.284 (0.937),1141,0.105,0.0857
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",log_emp,0.8259,0.2616,3.158,0.0016,***,0.3133,1.3385,0.826*** (0.262),1141,0.105,0.0857
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",log_age,-1.1698,0.3881,-3.014,0.0026,***,-1.9306,-0.4091,-1.170*** (0.388),1141,0.105,0.0857
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",exporter,-0.8971,0.6472,-1.386,0.1657,,-2.1656,0.3714,-0.897 (0.647),1141,0.105,0.0857
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",foreign_owned,-0.0653,1.5528,-0.042,0.9665,,-3.1087,2.9781,-0.065 (1.553),1141,0.105,0.0857
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",audited,1.6841,0.5787,2.91,0.0036,***,0.5499,2.8183,1.684*** (0.579),1141,0.105,0.0857
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",female_manager,0.4715,0.6902,0.683,0.4946,,-0.8813,1.8243,0.471 (0.690),1141,0.105,0.0857
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",const,7.9669,1.9813,4.021,0.0001,***,4.0836,11.8502,7.967*** (1.981),1136,0.0496,0.0299
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",credit_constrained,-0.5309,0.6404,-0.829,0.4071,,-1.7861,0.7243,-0.531 (0.640),1136,0.0496,0.0299
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",log_emp,0.2513,0.2735,0.919,0.3581,,-0.2847,0.7874,0.251 (0.273),1136,0.0496,0.0299
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",log_age,-0.4477,0.4341,-1.031,0.3024,,-1.2984,0.4031,-0.448 (0.434),1136,0.0496,0.0299
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",exporter,-1.0119,0.707,-1.431,0.1523,,-2.3976,0.3737,-1.012 (0.707),1136,0.0496,0.0299
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",foreign_owned,0.9336,1.5815,0.59,0.555,,-2.1662,4.0333,0.934 (1.582),1136,0.0496,0.0299
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",audited,1.1063,0.6336,1.746,0.0808,*,-0.1355,2.348,1.106* (0.634),1136,0.0496,0.0299
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model A (credit_constrained, OLS + FE + HC3)",female_manager,-0.4549,0.7249,-0.628,0.5303,,-1.8757,0.9658,-0.455 (0.725),1136,0.0496,0.0299
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",const,7.973,1.986,4.015,0.0001,***,4.0805,11.8656,7.973*** (1.986),1136,0.0496,0.0291
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",PCC,-0.4878,0.723,-0.675,0.4999,,-1.9049,0.9294,-0.488 (0.723),1136,0.0496,0.0291
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",FCC,-0.638,1.0487,-0.608,0.5429,,-2.6934,1.4173,-0.638 (1.049),1136,0.0496,0.0291
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",log_emp,0.2487,0.274,0.908,0.364,,-0.2883,0.7857,0.249 (0.274),1136,0.0496,0.0291
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",log_age,-0.4488,0.4353,-1.031,0.3025,,-1.302,0.4044,-0.449 (0.435),1136,0.0496,0.0291
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",exporter,-1.0166,0.7097,-1.432,0.152,,-2.4077,0.3744,-1.017 (0.710),1136,0.0496,0.0291
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",foreign_owned,0.9365,1.5821,0.592,0.5539,,-2.1644,4.0374,0.937 (1.582),1136,0.0496,0.0291
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",audited,1.109,0.6327,1.753,0.0797,*,-0.1312,2.3492,1.109* (0.633),1136,0.0496,0.0291
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)","Model B (PCC & FCC vs CU, OLS + FE + HC3)",female_manager,-0.4563,0.7257,-0.629,0.5295,,-1.8787,0.9661,-0.456 (0.726),1136,0.0496,0.0291
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model A (credit_constrained, OLS + FE + HC3)",const,11.5553,0.1539,75.082,0.0,***,11.2536,11.8569,11.555*** (0.154),1159,0.2374,0.222
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model A (credit_constrained, OLS + FE + HC3)",credit_constrained,-0.0973,0.055,-1.768,0.077,*,-0.2052,0.0105,-0.097* (0.055),1159,0.2374,0.222
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model A (credit_constrained, OLS + FE + HC3)",log_emp,0.024,0.025,0.959,0.3376,,-0.0251,0.0731,0.024 (0.025),1159,0.2374,0.222
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model A (credit_constrained, OLS + FE + HC3)",log_age,0.1477,0.0353,4.186,0.0,***,0.0785,0.2168,0.148*** (0.035),1159,0.2374,0.222
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model A (credit_constrained, OLS + FE + HC3)",exporter,0.3731,0.0601,6.203,0.0,***,0.2552,0.491,0.373*** (0.060),1159,0.2374,0.222
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model A (credit_constrained, OLS + FE + HC3)",foreign_owned,0.4213,0.1264,3.333,0.0009,***,0.1735,0.6691,0.421*** (0.126),1159,0.2374,0.222
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model A (credit_constrained, OLS + FE + HC3)",audited,0.2371,0.055,4.315,0.0,***,0.1294,0.3449,0.237*** (0.055),1159,0.2374,0.222
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model A (credit_constrained, OLS + FE + HC3)",female_manager,-0.146,0.0539,-2.71,0.0067,***,-0.2515,-0.0404,-0.146*** (0.054),1159,0.2374,0.222
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",const,11.5586,0.1537,75.19,0.0,***,11.2573,11.8599,11.559*** (0.154),1159,0.238,0.2219
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",PCC,-0.0714,0.0645,-1.107,0.2683,,-0.1979,0.055,-0.071 (0.065),1159,0.238,0.2219
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",FCC,-0.1597,0.0783,-2.04,0.0414,**,-0.313,-0.0063,-0.160** (0.078),1159,0.238,0.2219
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",log_emp,0.0226,0.0251,0.899,0.3686,,-0.0266,0.0717,0.023 (0.025),1159,0.238,0.2219
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",log_age,0.1468,0.0353,4.162,0.0,***,0.0777,0.216,0.147*** (0.035),1159,0.238,0.2219
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",exporter,0.37,0.0601,6.157,0.0,***,0.2522,0.4878,0.370*** (0.060),1159,0.238,0.2219
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",foreign_owned,0.4229,0.1263,3.349,0.0008,***,0.1754,0.6705,0.423*** (0.126),1159,0.238,0.2219
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",audited,0.2387,0.0551,4.335,0.0,***,0.1308,0.3466,0.239*** (0.055),1159,0.238,0.2219
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),"Model B (PCC & FCC vs CU, OLS + FE + HC3)",female_manager,-0.147,0.0538,-2.73,0.0063,***,-0.2525,-0.0414,-0.147*** (0.054),1159,0.238,0.2219

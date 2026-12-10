@@ -1,0 +1,7 @@
+﻿Branch_ID,Loan_Application_Behavior,Outcome_or_NonApp_Reason,External_Finance_Condition,WBES_Category,N_2024,Unweighted_2024_%,Weighted_2024_%,N_2019,Unweighted_2019_%,Weighted_2019_%
+Row1_CU_ApprovedFull,1. Có nộp đơn xin vay (k16_clean = 1),Được phê duyệt toàn bộ (k20a1 = 1),Không yêu cầu xét (Đã tiếp cận tín dụng đầy đủ),CU — Không bị hạn chế (fin25),393,33.56,35.79,51,7.53,5.75
+Row2_CU_NoNeed,2. Không nộp đơn vay (k16_clean = 0),Không cần vay — Đã đủ vốn (k17 = 1),Không yêu cầu xét (Đủ nguồn vốn nội bộ),CU — Không bị hạn chế (fin25),450,38.43,39.02,430,63.52,60.89
+Row3_PCC_ApprovedPart,3. Có nộp đơn xin vay (k16_clean = 1),Chỉ được phê duyệt một phần (k20a1 = 2),Không yêu cầu xét (Bị hạn chế định lượng một phần),PCC — Hạn chế một phần (fin24),27,2.31,1.31,7,1.03,1.23
+Row4_PCC_DiscouragedOrRejected_WithExt,4. Có nộp đơn (k16=1) hoặc Không nộp (k16=0),Bị từ chối (k20a1=3) HOẶC Nản lòng do rào cản (k17 in 2..7),CÓ sử dụng nguồn tài chính bên ngoài (ngoài vốn CSH k5i),PCC — Hạn chế một phần (fin24),203,17.34,17.24,153,22.6,23.8
+Row5_FCC_DiscouragedOrRejected_NoExt,5. Có nộp đơn (k16=1) hoặc Không nộp (k16=0),Bị từ chối (k20a1=3) HOẶC Nản lòng do rào cản (k17 in 2..7),KHÔNG có bất kỳ nguồn tài chính bên ngoài nào (k3a=100 & k5a+k5i=100),FCC — Hạn chế hoàn toàn (fin23),98,8.37,6.64,36,5.32,8.34
+Row6_Excluded_Missing,6. Hồ sơ loại trừ (Excluded / Missing),"Đơn đang chờ duyệt (-6), tự rút đơn (4), hoặc trả lời -9",Thiếu thông tin phân loại (Gán = NaN theo đúng chuẩn WBES),Loại khỏi mẫu CC (Missing),45,3.7,,83,10.92,

@@ -1,0 +1,44 @@
+﻿Variable,Description,N_2019 (Total=760),Valid_%_2019,N_2024 (Total=1216),Valid_%_2024
+wmedian,Trọng số mẫu (wmedian),760,100.0,1216,100.0
+wk14,Quy mô lao động chuẩn WBES (wk14),753,99.1,1216,100.0
+firm_size,Nhóm quy mô DN (Small/Medium/Large),753,99.1,1216,100.0
+sector_2024,Ngành khảo sát 2024 (8 ngành _2024_a4a),0,0.0,1216,100.0
+region_2024,Vùng khảo sát 2024 (10 vùng a2),0,0.0,1216,100.0
+region_nuts1,Đại vùng NUTS1 (5 vùng chung 2019-2024),760,100.0,1216,100.0
+fin6_wc_internal,"Vốn lưu động: Nguồn nội bộ / LN giữ lại (k3a, %)",629,82.8,1210,99.5
+fin7_wc_banks,"Vốn lưu động: Vay ngân hàng (k3bc, %)",629,82.8,1210,99.5
+fin_wc_nonbank,"Vốn lưu động: Tổ chức tài chính phi NH (k3e, %)",629,82.8,1210,99.5
+fin8_wc_supplier,"Vốn lưu động: Tín dụng nhà cung cấp/khách hàng (k3f, %)",629,82.8,1210,99.5
+fin_wc_other,"Vốn lưu động: Nguồn khác (k3hd, %)",629,82.8,1210,99.5
+fin19_wc_external,"Vốn lưu động: Tổng nguồn vốn bên ngoài (fin19, %)",629,82.8,1210,99.5
+perf4_buy_fixed_assets,Tỷ lệ DN có mua sắm TSCĐ (k4 / perf4),749,98.6,1210,99.5
+fin1_fa_internal,"Đầu tư TSCĐ: Nguồn nội bộ (k5a, % trên DN có k4=1)",94,12.4,652,53.6
+fin4_fa_equity,"Đầu tư TSCĐ: Phát hành vốn chủ sở hữu mới (k5i, %)",94,12.4,652,53.6
+fin2_fa_banks,"Đầu tư TSCĐ: Vay ngân hàng (k5bc, %)",94,12.4,652,53.6
+fin_fa_nonbank,"Đầu tư TSCĐ: Tổ chức tài chính phi NH (k5e, %)",94,12.4,652,53.6
+fin3_fa_supplier,"Đầu tư TSCĐ: Tín dụng nhà cung cấp/khách hàng (k5f, %)",94,12.4,652,53.6
+fin_fa_other,"Đầu tư TSCĐ: Nguồn khác (k5hdj, %)",94,12.4,652,53.6
+fin15_checking_acct,Có tài khoản thanh toán/tiết kiệm (k6 / fin15),755,99.3,1216,100.0
+overdraft_facility,Có hạn mức thấu chi (k7),757,99.6,1215,99.9
+fin14,Có khoản vay hoặc hạn mức tín dụng (k8 / _2024_k82 / fin14),755,99.3,1211,99.6
+fin11_collateral_req,"Khoản vay có yêu cầu TSĐB (k13 / fin11, trên DN có vay)",174,22.9,874,71.9
+fin10_collateral_pct,"Giá trị TSĐB / Giá trị khoản vay (k15a/k11 / fin10, %)",67,8.8,248,20.4
+k16_clean,Có nộp đơn xin vay vốn mới (k16 / _2024_k162),750,98.7,1189,97.8
+fin20_no_need_loan,Không xin vay vì đủ vốn / không có nhu cầu (fin20),750,98.7,1185,97.5
+fin21_loan_rejected,Đơn xin vay gần nhất bị từ chối (fin21),62,8.2,422,34.7
+audited,BCTC được kiểm toán độc lập (k21 / t2),750,98.7,1212,99.7
+fin16_obstacle_major,Tiếp cận tài chính là rào cản lớn/rất nghiêm trọng (k30>=3 / fin16),720,94.7,1202,98.8
+epay_received_pct_2024,"Tỷ lệ doanh thu nhận qua thanh toán điện tử (_2024_k33, %)",0,0.0,1201,98.8
+epay_made_pct_2024,"Tỷ lệ chi trả thực hiện qua thanh toán điện tử (_2024_k38, %)",0,0.0,1187,97.6
+CU,Không bị hạn chế tín dụng (CU / fin25),677,89.1,1171,96.3
+PCC,Bị hạn chế tín dụng một phần (PCC / fin24),677,89.1,1171,96.3
+FCC,Bị hạn chế tín dụng hoàn toàn (FCC / fin23),677,89.1,1171,96.3
+credit_constrained,Biến gộp Bị hạn chế tín dụng (PCC + FCC vs CU),677,89.1,1171,96.3
+emp_growth_perf2,"Tăng trưởng lao động hàng năm (emp_growth_perf2, %)",701,92.2,1200,98.7
+sales_growth,"Tăng trưởng doanh thu danh nghĩa hàng năm (sales_growth, %)",592,77.9,1196,98.4
+lp_growth,"Tăng trưởng năng suất lao động danh nghĩa (lp_growth, %)",586,77.1,1191,97.9
+ln_lp,Logarit năng suất lao động hiện tại ln(d2/l1) (ln_lp),708,93.2,1215,99.9
+exporter,Doanh nghiệp xuất khẩu trực tiếp >=10% doanh thu (exporter),741,97.5,1215,99.9
+foreign_owned,Doanh nghiệp có vốn nước ngoài >=10% (foreign_owned),740,97.4,1213,99.8
+firm_age,Tuổi doanh nghiệp (firm_age = a20y - b5),756,99.5,1212,99.7
+female_manager,Giám đốc điều hành cao nhất là Nữ (female_manager),760,100.0,1216,100.0

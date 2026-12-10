@@ -1,0 +1,61 @@
+﻿Model_ID,Dependent_Var,Variable,VIF
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",credit_constrained,1.081
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",log_emp,1.535
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",log_age,1.109
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",exporter,1.404
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",foreign_owned,1.071
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",audited,1.278
+M1A_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",female_manager,1.075
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",PCC,1.079
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",FCC,1.089
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",log_emp,1.543
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",log_age,1.11
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",exporter,1.408
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",foreign_owned,1.071
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",audited,1.279
+M1B_OLS_HC3,"Tăng trưởng lao động (emp_growth, %/năm)",female_manager,1.075
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",credit_constrained,1.08
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",log_emp,1.532
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",log_age,1.113
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",exporter,1.401
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",foreign_owned,1.067
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",audited,1.276
+M2A_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",female_manager,1.076
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",PCC,1.08
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",FCC,1.088
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",log_emp,1.54
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",log_age,1.113
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",exporter,1.406
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",foreign_owned,1.067
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",audited,1.277
+M2B_OLS_HC3,"Tăng trưởng doanh thu danh nghĩa (sales_growth, %/năm)",female_manager,1.076
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",credit_constrained,1.081
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",log_emp,1.531
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",log_age,1.111
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",exporter,1.405
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",foreign_owned,1.068
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",audited,1.277
+M3A_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",female_manager,1.076
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",PCC,1.08
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",FCC,1.09
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",log_emp,1.54
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",log_age,1.111
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",exporter,1.408
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",foreign_owned,1.068
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",audited,1.278
+M3B_OLS_HC3,"Tăng trưởng NSLĐ danh nghĩa (lp_growth, %/năm)",female_manager,1.076
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),credit_constrained,1.08
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),log_emp,1.54
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),log_age,1.114
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),exporter,1.402
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),foreign_owned,1.067
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),audited,1.278
+M4A_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),female_manager,1.074
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),PCC,1.08
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),FCC,1.087
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),log_emp,1.547
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),log_age,1.115
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),exporter,1.407
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),foreign_owned,1.067
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),audited,1.279
+M4B_OLS_HC3,Log Năng suất lao động hiện tại ln(d2/l1) (ln_lp),female_manager,1.074

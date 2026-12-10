@@ -1,0 +1,18 @@
+﻿Category,Variable,Indicator_Label,N_2024,Weighted_Mean_2024,Unweighted_Mean_2024,Weighted_Median_2024,Unweighted_Median_2024,N_2019,Weighted_Mean_2019,Unweighted_Mean_2019,Weighted_Median_2019,Unweighted_Median_2019,Diff_Weighted_24_vs_19,Diff_Unweighted_24_vs_19
+Dịch vụ Ngân hàng & Tín dụng,fin15_checking_acct,"Có tài khoản thanh toán hoặc tiết kiệm (k6 / fin15, %)",1216,97.25,97.78,100.0,100.0,755,96.29,97.48,100.0,100.0,0.97,0.3
+Dịch vụ Ngân hàng & Tín dụng,overdraft_facility,"Có hạn mức thấu chi (Overdraft facility - k7, %)",1215,73.18,74.65,100.0,100.0,757,67.89,65.13,100.0,100.0,5.29,9.52
+Dịch vụ Ngân hàng & Tín dụng,fin14,"Đang có khoản vay hoặc hạn mức tín dụng (k8 / _2024_k82 / fin14, %)",1211,73.44,74.32,100.0,100.0,755,23.35,23.05,0.0,0.0,50.09,51.27
+Tài sản đảm bảo (Collateral),fin11_collateral_req,"Tỷ lệ khoản vay có yêu cầu tài sản đảm bảo (k13 / fin11, %)",874,31.22,37.07,0.0,0.0,174,57.3,57.47,100.0,100.0,-26.08,-20.4
+Tài sản đảm bảo (Collateral),fin10_collateral_pct,"Giá trị TSĐB / Giá trị khoản vay - Đã loại lỗi id=659137 năm 2019 (fin10, %)",248,88.03,95.24,70.0,70.0,67,105.25,102.99,100.0,100.0,-17.23,-7.76
+Nhu cầu & Kết quả Xin vay,k16_clean,"Có nộp đơn xin vay vốn mới trong năm tài chính vừa qua (k16, %)",1189,37.56,36.5,0.0,0.0,750,8.44,9.47,0.0,0.0,29.12,27.03
+Nhu cầu & Kết quả Xin vay,fin20_no_need_loan,"Không nộp đơn xin vay vì đã đủ vốn / không có nhu cầu (fin20, %)",1185,38.6,37.97,0.0,0.0,750,57.78,57.33,100.0,100.0,-19.18,-19.36
+Nhu cầu & Kết quả Xin vay,fin21_loan_rejected,"Tỷ lệ đơn xin vay bị từ chối thẳng (fin21, % trên số nộp đơn)",422,0.77,0.47,0.0,0.0,62,11.48,6.45,0.0,0.0,-10.71,-5.98
+Minh bạch & Cảm nhận Rào cản,audited,"Báo cáo tài chính được kiểm toán độc lập (k21 / t2, %)",1212,34.21,44.55,0.0,0.0,750,15.09,21.2,0.0,0.0,19.13,23.35
+Minh bạch & Cảm nhận Rào cản,fin16_obstacle_major,"Đánh giá tiếp cận tài chính là rào cản Lớn/Rất nghiêm trọng (k30>=3 / fin16, %)",1202,6.27,8.32,0.0,0.0,720,11.9,9.58,0.0,0.0,-5.62,-1.26
+Minh bạch & Cảm nhận Rào cản,obst1_biggest_finance,"Chọn Tiếp cận tài chính là rào cản lớn nhất số 1 (m1a==1 / obst1, %)",1055,5.42,5.88,0.0,0.0,754,5.36,4.77,0.0,0.0,0.06,1.1
+Thanh toán số (Chỉ có năm 2024),epay_received_pct_2024,"Tỷ trọng doanh thu nhận qua thanh toán điện tử (_2024_k33, %)",1201,86.26,86.24,99.0,98.0,0,,,,,,
+Thanh toán số (Chỉ có năm 2024),epay_made_pct_2024,"Tỷ trọng chi trả thực hiện qua thanh toán điện tử (_2024_k38, %)",1187,89.79,90.86,100.0,100.0,0,,,,,,
+Phân loại Hạn chế Tín dụng,CU,"Không bị hạn chế tín dụng (CU / fin25, %)",1171,74.81,71.99,100.0,100.0,677,66.64,71.05,100.0,100.0,8.17,0.94
+Phân loại Hạn chế Tín dụng,PCC,"Bị hạn chế tín dụng một phần (PCC / fin24, %)",1171,18.55,19.64,0.0,0.0,677,25.03,23.63,0.0,0.0,-6.47,-3.99
+Phân loại Hạn chế Tín dụng,FCC,"Bị hạn chế tín dụng hoàn toàn (FCC / fin23, %)",1171,6.64,8.37,0.0,0.0,677,8.34,5.32,0.0,0.0,-1.69,3.05
+Phân loại Hạn chế Tín dụng,credit_constrained,"Tổng tỷ lệ DN bị hạn chế tín dụng (PCC + FCC, %)",1171,25.19,28.01,0.0,0.0,677,33.36,28.95,0.0,0.0,-8.17,-0.94
