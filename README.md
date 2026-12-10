@@ -80,7 +80,7 @@ $$\text{Model B (Tiered Intensity):} \quad Y_i = \beta_0 + \beta_1 \cdot \text{P
 | **Robust Wald $F$ (`HC3`)** | 3.02\*\*\* | 2.89\*\*\* | 5.33\*\*\* | 5.10\*\*\* | 2.24\*\*\* | **18.89\*\*\*** | **18.23\*\*\*** |
 | **Max VIF (Focus & Controls)** | 1.53 | 1.54 | 1.53 | 1.54 | 1.53 | 1.54 | 1.55 |
 
-*Notes: `HC3` robust standard errors in parentheses. Significance levels: `* p < 0.10`, `** p < 0.05`, `*** p < 0.01`. Revenue and labor productivity growth are nominal. In Pooled 2019–2024 Clustered SE robustness checks, `credit_constrained` remains strongly negative for employment growth (`-0.836***`, `p = 0.0009`, `N = 1,756`) and negative for nominal revenue growth (`-0.823`, `p = 0.1491`, `N = 1,669`). After Cook's D outlier trimming (`R3`), `FCC` reaches `-0.174***` (`p = 0.0065`, $R^2 = 0.3305$) in `M4B`.*
+*Notes: `HC3` robust standard errors in parentheses. Significance levels: `* p < 0.10`, `** p < 0.05`, `*** p < 0.01`. Revenue and labor productivity growth are nominal. In Pooled 2019–2024 Clustered SE robustness checks, `credit_constrained` remains strongly negative for employment growth (`-0.836***`, `p = 0.0009`, `N = 1,756`) and negative for nominal revenue growth (`-0.823`, `p = 0.1491`, `N = 1,669`). After Cook's D outlier trimming (`R3`), `FCC` reaches `-0.174***` (`p = 0.0065`, R² = 0.3305) in `M4B`.*
 
 ![OLS vs WLS Regression Coefficient Forest Plot](assets/ols_vs_wls_regression_forest_plot.png)
 
